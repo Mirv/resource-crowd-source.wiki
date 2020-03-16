@@ -1,0 +1,8 @@
+- id
+- name
+- street address
+- zipcode
+- city
+- number
+- lat
+- long
